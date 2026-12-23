@@ -1,0 +1,16 @@
+{
+  "name": "mall-swarm-common",
+  "system": "mall-swarm",
+  "role": "LIBRARY",
+  "description": "通用工具类与公共基础代码：统一响应/异常处理、全局配置、Redis/MinIO/OSS 等公共组件封装。",
+  "techStack": "Java 17 / Spring Boot 3.5.14 / Hutool / Maven",
+  "isEntry": false,
+  "allowAgentModify": true,
+  "buildCommand": "mvn -q -DskipTests install",
+  "testCommand": "mvn -q test",
+  "dependsOn": [],
+  "modules": [
+    "mall-common"
+  ],
+  "language": "Java"
+}
